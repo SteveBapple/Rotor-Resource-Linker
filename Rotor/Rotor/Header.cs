@@ -1,0 +1,1 @@
+﻿global using Singletons = System.Linker.Singletons;

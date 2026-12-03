@@ -1,0 +1,25 @@
+﻿{
+  "id": 1,
+  "firstName": "Jane",
+  "lastName": "Doe",
+  "email": "jane.doe@example.com",
+  "age": 32,
+  "dateOfBirth": "1993-05-17",
+  "isActive": true,
+  "address": {
+    "street": "123 Main St",
+    "city": "Orlando",
+    "state": "FL",
+    "postalCode": "32801"
+  },
+  "phoneNumbers": [
+    {
+      "type": "mobile",
+      "number": "555-123-4567"
+    },
+    {
+      "type": "home",
+      "number": "555-987-6543"
+    }
+  ]
+}
